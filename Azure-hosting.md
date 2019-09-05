@@ -73,9 +73,16 @@ You have now enabled authentication 🔑 You can check this using e.g. incognito
 
 Note that there is a potential bug in Azure, so you might see the message below when logging in, in which case an Omnia administrator must approve the application.
 
-![image](https://user-images.githubusercontent.com/31612826/64260638-885f4880-cf2b-11e9-96e4-d7913431edc9.png)
+![image](https://user-images.githubusercontent.com/31612826/64313457-f5b2be00-cfab-11e9-9df7-d4dcbdb80ba0.png)
+
+
 
 ***
+***
+
+
+
+
 
 # :construction::construction: To be changed :construction::construction:
 
